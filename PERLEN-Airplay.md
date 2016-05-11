@@ -51,3 +51,11 @@ Clone from github repository
 `update-rc.d shairport defaults`    
 
 ### 4. Edit rooms
+
+`nano /etc/init.d/shairport`
+
+`DAEMON_ARGS=”-w $PIDFILE -a Room-7 -p <passwort>”`
+
+### 5. Start Shairport
+
+service shairport start
