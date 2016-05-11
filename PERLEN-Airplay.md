@@ -2,7 +2,7 @@
 
 ### -Shairport
 
-### install on sd-card
+### 1. install on sd-card
 
 `diskutil list`
 
@@ -10,13 +10,13 @@
 
 `sudo dd if=/Users/user/Downloads/raspbian-jessie-lite.img of=/dev/disk2 bs=1m`
 
-### Login
+### 2. Login
 
 user : pi
 
 Passwort : raspberry
 
-### Install
+### 3. Install
 
 login as root
 
@@ -49,3 +49,5 @@ Clone from github repository
 `chmod a+x shairport `    
 
 `update-rc.d shairport defaults`    
+
+### 4. Edit rooms
