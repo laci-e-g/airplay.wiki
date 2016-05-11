@@ -39,9 +39,9 @@ Clone from github repository
 
 `git clone https://github.com/abrasive/shairport.git`
 
-`cd shairport `
-`make install `
-`cp shairport.init.sample /etc/init.d/shairport `
-`cd /etc/init.d `
-`chmod a+x shairport `
-`update-rc.d shairport defaults`
+`cd shairport `    
+`make install `    
+`cp shairport.init.sample /etc/init.d/shairport `    
+`cd /etc/init.d `    
+`chmod a+x shairport `    
+`update-rc.d shairport defaults`    
